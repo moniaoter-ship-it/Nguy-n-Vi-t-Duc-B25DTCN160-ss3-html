@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form đăng ký thành viên</title>
+</head>
+<body>
+
+<form action="" method="post">
+
+    <div>
+            <label for="username">Họ Và Tên:</label>
+            <input
+            type="text"
+            placeholder="nhập tên người dùng"
+            maxlength="10"
+            minlength="2"
+            name="username"
+            id="username"
+            required>
+        </div>
+        <br>
+
+    <div><label>Ngày sinh:</label> 
+        <input type="date"></div>
+        <br>
+
+    <div>
+        <label>Giới tính:</label>
+        <input type="radio" name="gioitinh"> Nam
+        <input type="radio" name="gioitinh"> Nữ
+    </div>
+    <br>
+
+    <div><label>Số điện thoại:</label> 
+        <input type="text"></div><br>
+
+    <div><label>Email:</label> 
+        <input type="email"></div>
+        <br>
+
+    <div><label>Địa chỉ:</label>
+        <br>
+        <textarea rows="3"></textarea>
+    </div>
+    <br>
+
+    <div>
+        <label>Vai trò trong nhóm:</label>
+        <select>
+            <option>Thành viên</option>
+            <option>Quản lý</option>
+            <option>Trưởng nhóm</option>
+        </select>
+    </div>
+    <br>
+
+    <div></label>Sở thích:<label>
+         <input type="text"></div>
+         <br>
+
+    <div><label>Kỹ năng:</label>
+        <br>
+        <textarea rows="3"></textarea>
+    </div>
+    <br>
+
+    <div>
+        <label>Thời gian rảnh:</label>
+        <input type="checkbox"> Sáng
+        <input type="checkbox"> Chiều
+        <input type="checkbox"> Tối
+    </div><br>
+
+    <div><label>Lý do tham gia nhóm:</label>
+        <br>
+        <textarea rows="3"></textarea>
+    </div><br>
+
+    <div><label>Màu yêu thích:</label>
+         <input type="color"></div>
+         <br>
+
+    <div>
+        <label>Đăng ký nhận bản tin:</label>
+        <input type="checkbox"> Có
+    </div><br>
+
+    <div>
+       Nhận thông báo qua:
+        <input type="radio" name="thongbao"> Email
+        <input type="radio" name="thongbao"> SMS
+    </div><br>
+
+    <button type="submit">Đăng ký thành viên</button>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form căn cước công dân</title>
+</head>
+<body>
+
+<form action="" method="post">
+
+    <div>
+            <label for="username">Họ Và Tên:</label>
+            <input
+            type="text"
+            placeholder="nhập tên người dùng"
+            maxlength="10"
+            minlength="2"
+            name="username"
+            id="username"
+            required>
+        </div>
+    <br>
+
+    <div><label>Ngày sinh:</label> 
+        <input type="date"></div>
+    <br>
+
+    <div>
+        <label>Giới tính:</label>
+        <input type="radio" name="gioitinh"> Nam
+        <input type="radio" name="gioitinh"> Nữ
+    </div>
+    <br>
+
+    <div><label>Số căn cước công dân:</label> 
+        <input type="text"></div>
+    <br>
+
+    <div><label>Ngày cấp:</label> 
+        <input type="date"></div>
+    <br>
+
+    <div><label>Nơi cấp:</label> 
+        <input type="text"></div>
+    <br>
+
+    <div><label>Số điện thoại:</label>
+         <input type="text"></div>
+    <br>
+
+    <div><label>Email:</label> 
+        <input type="email"></div>
+    <br>
+
+    <div><label>Địa chỉ thường trú:</label>
+        <br>
+        <textarea rows="3"></textarea>
+    </div>
+    <br>
+    <div>
+        <label>Loại CCCD:</label>
+        <input type="radio" name="loaicccd"> Mới
+        <input type="radio" name="loaicccd"> Cũ
+    </div>
+    <br>
+
+    <div><label>Dân tộc:</label> 
+        <input type="text"></div>
+    <br>
+
+    <div><label>Tôn giáo:</label> 
+        <input type="text"></div>
+    <br>
+
+    <div><label>Quốc tịch:</label> 
+        <input type="text" value="Việt Nam"></div>
+    <br>
+
+    <div><label>Họ tên cha/mẹ:</label> 
+        <input type="text"></div>
+    <br>
+
+    <div><label>CMND/CCCD cha/mẹ:</label> 
+        <input type="text"></div>
+    <br>
+
+    <div>
+        <select>
+            <option value="ChonTinh/Thanhpho"> Chọn Tỉnh/Thành phố</option>
+            <option value="HaNoi">Hà Nội</option>
+            <option value="TPHoChiMinh">TP Hồ Chí Minh</option>
+            <option value="DaNang">Đà Nẵng</option>
+        </select>
+    </div>
+    <br>
+
+    <button type="submit">Gửi thông tin</button>
+
+</form>
+
+</body>
+</html>

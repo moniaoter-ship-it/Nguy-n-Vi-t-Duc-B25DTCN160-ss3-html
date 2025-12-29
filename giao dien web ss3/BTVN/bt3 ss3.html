@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form thông tin cơ bản</title>
+</head>
+<body>
+
+    <h3>Hãy tạo ra một form điền thông tin cơ bản sau</h3>
+
+    <form action="" method="post">
+
+        <div>
+            <label for="username">Họ Và Tên:</label>
+            <input
+            type="text"
+            placeholder="nhập tên người dùng"
+            maxlength="10"
+            minlength="2"
+            name="username"
+            id="username"
+            required>
+        </div>
+        <br>
+
+        <div>Email: <input type="email"></div>
+        <br>
+
+        <div>Ngày tháng năm sinh: <input type="date"></div>
+        <br>
+
+        <div>
+            <label>Giới tính:</label>
+            <input type="radio" name="gioitinh"> Nam
+            <input type="radio" name="gioitinh"> Nữ
+        </div>
+        <br>
+
+        <div>
+            <label>Số điện thoại:</label>
+            <input type="text">
+        </div>
+        <br>
+
+        <div>
+            <label>Chuyên ngành:</label>
+            <input type="text">
+        </div>
+        <br>
+
+        <div>
+            <label>Năm nhập học:</label>
+            <input type="number">
+        </div>
+        <br>
+
+        <div>
+            <label>Điểm GPA:</label>
+            <input type="text">
+        </div>
+        <br>
+
+        <div>
+            <label>Địa chỉ:</label><br>
+            <textarea rows="4" cols="40"></textarea>
+        </div>
+        <br>
+
+        <div>
+            <label>Lớp học:</label>
+            <select>
+            <option value="Lop1">Lớp 1</option>
+            <option value="Lop2">Lớp 2</option>
+            <option value="Lop3">Lớp 3</option>
+            </select>
+        </div>
+        <br>
+
+        <div>
+            <label>Ngày đăng ký học:</label>
+            <input type="datetime-local">
+        </div>
+        <br>
+
+        <button type="submit">Gửi thông tin</button>
+
+    </form>
+
+</body>
+</html>

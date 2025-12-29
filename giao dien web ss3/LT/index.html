@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form cơ bản</title>
+</head>
+<body>
+
+<!-- Form: tạo biểu mẫu thao tác với dữ liệu -->
+<!-- method="post": gửi dữ liệu ẩn -->
+<form action="" method="post">
+
+    <!-- input type="text": nhập chữ -->
+    <!-- required: bắt buộc nhập dữ liệu -->
+    <div>
+        <label for="username">Tên người dùng:</label>
+        <input
+            type="text"
+            placeholder="nhập tên người dùng"
+            maxlength="10"
+            minlength="2"
+            name="username"
+            id="username"
+            required>
+    </div>
+    <br>
+
+    <!-- input type="number": nhập số -->
+    <div>Tuổi: <input type="number"></div>
+    <br>
+
+    <!-- input type="email": nhập email -->
+    <div>Email: <input type="email"></div>
+    <br>
+
+    <!-- input type="color": chọn màu -->
+    <div>Chọn màu yêu thích: <input type="color"></div>
+    <br>
+
+    <!-- input type="date": chọn ngày -->
+    <div>Ngày tháng năm sinh: <input type="date"></div>
+    <br>
+
+    <!-- input type="password": nhập mật khẩu -->
+    <div>Mật khẩu: <input type="password"></div>
+    <br>
+
+    <!-- input type="range": thanh kéo -->
+    <div>Mức độ: <input type="range"></div>
+    <br>
+
+    <!-- textarea: giống input nhưng nhập được nhiều dòng -->
+    <textarea name="" id="" rows="5"></textarea>
+    <br>
+
+    <div>
+        <label for="nam">Nam</label>
+        <input type="radio" id="nam" name="gioitinh" value="nam">
+
+        <label for="nu">Nữ</label> 
+        <input type="radio" id="nu" name="gioitinh" value="nu">
+    </div>
+    <br>
+
+    <div>
+        <label for="namCheckBox">Nam check box</label>
+        <input
+            type="checkbox"
+            id="namCheckBox"
+            name="gioiTinh"
+            value="nam">
+
+        <label for="nuCheckBox">Nữ check box</label>
+        <input
+            type="checkbox"
+            id="nuCheckBox"
+            name="gioiTinh"
+            value="nu">
+    </div>
+    <br>
+
+    <!-- Checkbox: chọn nhiều lựa chọn -->
+    <div>
+        <select name="thanhPho" id="thanhPho">
+            <option value="HaNam">Hà Nam</option>
+            <option value="HaNoi">Hà Nội</option>
+            <option value="NinhBinh">Ninh Bình</option>
+        </select>
+    </div>
+    <br>
+
+    <!-- Select, option: lựa chọn dạng drop-down -->
+    <button type="submit">Gửi</button>
+
+</form>
+
+</body>
+</html>

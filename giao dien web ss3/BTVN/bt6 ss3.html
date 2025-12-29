@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký hội viên</title>
+</head>
+<body>
+
+<form action="" method="post">
+
+    <div>
+            <label for="username">Họ Và Tên:</label>
+            <input
+            type="text"
+            placeholder="nhập tên người dùng"
+            maxlength="10"
+            minlength="2"
+            name="username"
+            id="username"
+            required>
+        </div>
+
+    <div>
+        <label for="dob">Ngày sinh:</label>
+        <input type="date" id="dob" name="dob">
+    </div>
+    <br>
+
+    <div>
+        <label>Giới tính:</label>
+        <input type="radio" name="gender" id="nam">
+        <label for="nam">Nam</label>
+        <input type="radio" name="gender" id="nu">
+        <label for="nu">Nữ</label>
+    </div>
+    <br>
+
+    <div>
+        <label for="phone">Số điện thoại:</label>
+        <input type="text" id="phone" name="phone">
+    </div>
+    <br>
+
+    <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+    </div>
+    <br>
+
+    <div>
+        <label for="company">Tên công ty:</label>
+        <input type="text" id="company" name="company">
+    </div>
+    <br>
+
+    <div>
+        <label for="role">Vai trò trong công ty:</label>
+        <select id="role" name="role">
+            <option>Giám đốc điều hành (CEO)</option>
+            <option>Quản lý</option>
+            <option>Nhân viên</option>
+        </select>
+    </div>
+    <br>
+
+    <div>
+        <label for="size">Quy mô công ty:</label>
+        <select id="size" name="size">
+            <option>Doanh nghiệp nhỏ</option>
+            <option>Doanh nghiệp vừa</option>
+            <option>Doanh nghiệp lớn</option>
+        </select>
+    </div>
+    <br>
+
+    <div>
+        <label for="field">Ngành nghề công ty:</label>
+        <input type="text" id="field" name="field">
+    </div>
+    <br>
+
+    <div>
+        <label for="reason">Lý do tham gia:</label><br>
+        <textarea id="reason" name="reason" rows="3"></textarea>
+    </div>
+    <br>
+
+    <div>
+        <label for="experience">Kinh nghiệm lãnh đạo:</label><br>
+        <textarea id="experience" name="experience" rows="3"></textarea>
+    </div>
+    <br>
+
+    <div>
+        <label for="goal">Mục tiêu tham gia:</label><br>
+        <textarea id="goal" name="goal" rows="3"></textarea>
+    </div>
+    <br>
+
+    <div>
+        <label>Chương trình mong muốn:</label><br>
+        <input type="checkbox" id="net">
+        <label for="net">Networking</label>
+        <input type="checkbox" id="work">
+        <label for="work">Workshops</label>
+        <input type="checkbox" id="talk">
+        <label for="talk">Hội thảo</label>
+    </div>
+    <br>
+
+    <div>
+        <input type="checkbox" id="news">
+        <label for="news">Đăng ký nhận bản tin</label>
+    </div>
+    <br>
+
+    <button type="submit">Đăng ký hội viên</button>
+
+</form>
+
+</body>
+</html>
